@@ -4,6 +4,8 @@ You can use this algorithm with your test cases where faults and their triggers 
 
 In the project, practitioners can compute average percentage of fault detection
 
+
+![](http://muhammedozturk.sakarya.edu.tr/timthumb.php?src=http://muhammedozturk.sakarya.edu.tr/sites/muhammedozturk.sakarya.edu.tr/image/bat.png&w=170&h=136)
 Example test cases:
  
 
